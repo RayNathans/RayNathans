@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 20:49 UTC",
+  "updated": "2026-12-06 08:01 UTC",
   "since": "2024-02",
   "followers": 0,
   "public_repos": 4,
@@ -7,14 +7,14 @@
   "commits": 67,
   "prs": 0,
   "issues": 0,
-  "contrib_year": 1797,
+  "contrib_year": 1665,
   "streak": {
-    "total": 1797,
-    "current": 6,
+    "total": 1665,
+    "current": 0,
     "longest": 6,
-    "current_range": "2026-11-29 – 2026-12-04",
-    "longest_range": "2025-12-01 – 2025-12-06",
-    "range": "2025-11-30 – 2026-12-05"
+    "current_range": "",
+    "longest_range": "2026-04-19 – 2026-04-24",
+    "range": "2025-12-07 – 2026-12-06"
   },
   "languages": [
     {
